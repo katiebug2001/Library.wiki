@@ -14,8 +14,13 @@ Library class:
 * Add books (by ISBN)
 * Search for book by ISBN, author, or title
 
+
 Book class:
 * ISBN
 * author
 * title
 
+bookend
+* load file
+* create library
+* store books in file
