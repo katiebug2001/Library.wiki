@@ -9,6 +9,7 @@ Eventual Goals:
 * store series, user ratings & similar/related books
 * interact with users: recommend to another user, mark as read
 * store other types of media (movies, music, etc)
+* owner
 
 Library class:
 * Add books (by ISBN)
